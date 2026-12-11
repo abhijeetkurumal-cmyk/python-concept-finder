@@ -1,0 +1,4 @@
+list: Stores multiple items
+tuple: Immutable collection
+set: Stores unique values
+dictionary: enters key values
